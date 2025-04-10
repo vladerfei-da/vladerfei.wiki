@@ -1,4 +1,4 @@
-# **Автоматичний запуск скрипта в SQL Server без SQL Server Agent**
+# Автоматичний запуск скрипта в SQL Server без SQL Server Agent
 ***
 ## 1. Перевірка чи встановлений sqlcmd
 
@@ -6,7 +6,7 @@
 * Вводимо команду:
 `sqlcmd -?` [_Microsoft Documentation_](https://learn.microsoft.com/en-us/sql/tools/sqlcmd/sqlcmd-utility?view=sql-server-ver16&tabs=go%2Cwindows%2Cwindows-support&pivots=cs1-bash)
 
-  ⚠️ **$${\color{red}Увага!}$$** _Якщо відобразилась довідка — перевірка пройдена. Якщо ні — треба встановити утиліту `sqlcmd `([_інструкція_](https://learn.microsoft.com/en-us/sql/tools/sqlcmd/sqlcmd-utility?view=sql-server-ver16&tabs=go%2Cwindows%2Cwindows-support&pivots=cs1-bash))._
+  ⚠️ **Увага!** _Якщо відобразилась довідка — перевірка пройдена. Якщо ні — треба встановити утиліту `sqlcmd `([_інструкція_](https://learn.microsoft.com/en-us/sql/tools/sqlcmd/sqlcmd-utility?view=sql-server-ver16&tabs=go%2Cwindows%2Cwindows-support&pivots=cs1-bash))._
 ***
 ## 2.  Створити _.sql_ файл із запитом
 
