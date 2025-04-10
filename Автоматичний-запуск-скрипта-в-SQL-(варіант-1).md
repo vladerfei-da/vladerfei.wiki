@@ -63,12 +63,12 @@ GROUP BY [country], MONTH([date]);
 
 
 * Обрати _Create Basic Task_.
-
+<!--- скрін вікна 1 ----->
 ![image](https://github.com/user-attachments/assets/2481d526-73bd-4800-b291-99018f342ffc)
 
 * Назва: Daily SQL Update
 * Обрати період запуску скрипта (в даному випадку Daily), виставляємо час (наприклад, 2:50:00).
-
+<!--- скрін вікна 2 ----->
 ![image](https://github.com/user-attachments/assets/c9ac78f6-c3be-45e1-942b-c61cadec3f03)
 
 
