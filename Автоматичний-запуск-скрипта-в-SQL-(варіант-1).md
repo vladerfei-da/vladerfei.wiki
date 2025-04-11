@@ -54,6 +54,8 @@ GROUP BY [country], MONTH([date]);
 * Зберігаємо файл як `C:\Scripts\run_day.bat`
 ![image](https://github.com/user-attachments/assets/7d23dbf9-b2ca-4d8d-a8e5-d9ca28492650)
 
+***
+
 ## 4. Налаштовуємо запуск через ![image](https://github.com/user-attachments/assets/0d4c7e27-1b98-4e66-a1aa-b54dffbe12e0)_(Windows Task Scheduler)_
 
 * Відкрити Task Scheduler (Планувальник завдань).
